@@ -52,3 +52,5 @@ npm install && npm run build
 All sizes, errors and prices are my guesses (`config.yml`), and the result depends most on how far gauges drift. If they are checked every month, trusting the workshops is almost good enough. People who measure in different ways, tools that wear during a batch, and parts that can be repaired instead of thrown away are left out. A first real check would be cheap: send one piece around five workshops, let each write down its size, and compare.
 
 A practice project by Harsh Paswan. Not connected to any company.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
