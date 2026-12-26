@@ -1,5 +1,7 @@
 # All parts passed
 
+> **Every part passed its check. Why does the unit not fit?** The gauges disagree. One master piece for all five workshops lifts good units from 74% to 99%.
+
 A small gear unit is made of five parts from five workshops. Every part passes the check of its own workshop. Then the units are put together, and a quarter of them do not fit. Who is wrong?
 
 **[Walk down the lane](https://harshpaswanpro.github.io/all-parts-passed/)**
