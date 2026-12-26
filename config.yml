@@ -1,0 +1,21 @@
+# One small gear unit from five workshops. All numbers are my guesses.
+gap: 60              # micrometres that must be left between the stack and the cover
+play: 32             # the unit works if the gap is within this much of the target
+drawing: 18          # micrometres that every part may differ from its drawing
+batch: 100           # units in one batch
+parts:               # sign: does a longer part make the gap larger (+1) or smaller (-1)
+  housing: {name: Housing, mm: 120, sign: 1, sd: 7.0, cost: 900}
+  gear: {name: Gear, mm: 45, sign: -1, sd: 6.0, cost: 700}
+  bearing: {name: Bearing seat, mm: 22, sign: -1, sd: 5.0, cost: 350}
+  spacer: {name: Spacer, mm: 15, sign: -1, sd: 4.0, cost: 120}
+  cover: {name: Cover, mm: 38, sign: -1, sd: 6.0, cost: 400}
+drift: 3.2           # micrometres that a gauge is off, times the root of the months since its last check
+months: [1, 24]      # months since the last check of the gauge
+warm: [0, 14]        # how much warmer than the room a part is when it is measured, kelvin
+grow: 0.0117         # micrometres for each millimetre and kelvin (steel)
+left: 1.5            # error that stays after a visit with the master piece
+again: {error: 2.0, price: 60}   # measuring every part a second time in one room, rupees
+open: 1800           # rupees to open a unit that does not fit and find out why
+trip: 900            # rupees to take the master piece to one workshop
+visits: 3            # workshops that can be visited in the game
+runs: 400
